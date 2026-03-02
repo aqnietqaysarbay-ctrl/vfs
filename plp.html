@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Here is my localstorage</h2>
+    <input type="text" placeholder="to do..." />
+    <button>add</button>
+    <div class="newjobs">
+      <div class="job">frontend</div>
+      <div class="job">backend</div>
+      <div class="job">frontend</div>
+      <div class="job">fullstack</div>
+      <div class="job">designer</div>
+      <div class="job">mobilwik</div>
+      <div class="job">fullstack</div>
+      <div class="job">fullstack</div>
+      <div class="job">fullstack</div>
+      <div class="job">fullstack</div>
+      <div class="job">fullstack</div>
+      <div class="job">fullstack</div>
+      <div class="job">fullstack</div>
+      <div class="job">fullstack</div>
+      <div class="job">fullstack</div>
+      <div class="job">fullstack</div>
+    </div>
+    <script>
+      const jobs = document.querySelectorAll(".job");
+      const backend = [...jobs].filter((i) => i.textContent === "fullstack");
+      for (let i = 0; i < backend.length; i++) {
+        console.log(backend[i]);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: hsl(207, 26%, 17%);
+        color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        margin: 0;
+        box-sizing: border-box;
+        padding: 0;
+      }
+      .head {
+        background-color: hsl(209, 23%, 22%);
+        display: flex;
+        gap: 970px;
+        padding: 10px 20px 10px 20px;
+      }
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        position: relative;
+      }
+      .minicontainer {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px 100px 10px 100px;
+      }
+      .menu {
+        display: flex;
+        flex-direction: row;
+        gap: 750px;
+        width: 1250px;
+      }
+      .card {
+        background-color: hsl(209, 23%, 22%);
+        width: 250px;
+        height: 320px;
+        overflow: hidden;
+        border-radius: 5px;
+      }
+      .card.image {
+        flex: 1;
+        height: 160px;
+      }
+      .card.textofcard {
+        flex: 1;
+        height: 160px;
+      }
+      #card::placeholder {
+        color: rgba(255, 255, 255, 0.745);
+      }
+      .textofcard {
+        padding: 7px;
+        padding-left: 25px;
+        line-height: 9px;
+        font-size: 14px;
+      }
+      span {
+        opacity: 0.7;
+      }
+      .BIG1 {
+        width: 1250px;
+        display: flex;
+        gap: 83px;
+        flex-wrap: wrap;
+      }
+
+      .BIGGER {
+        width: 1250px;
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+      }
+      .card img {
+        width: 250px;
+        height: 150px;
+      }
+      input {
+        padding: 10px;
+        display: flex;
+        flex-direction: row;
+      }
+      .country-page {
+        background: hsl(207, 26%, 17%);
+        color: white;
+        padding: 60px;
+        font-family: Arial, sans-serif;
+        position: absolute;
+        height: 900px;
+        width: 1350px;
+      }
+      .up {
+        position: absolute;
+      }
+
+      .country-page .back-btn {
+        background: hsl(209, 23%, 22%);
+        color: white;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      .content {
+        margin-left: 100px;
+      }
+      .back-btn {
+        margin-left: 100px;
+      }
+      .country-page .content {
+        margin-top: 60px;
+        display: flex;
+        gap: 80px;
+        align-items: center;
+      }
+
+      .country-page .flag img {
+        width: 500px;
+        border-radius: 5px;
+      }
+
+      .country-page .info h1 {
+        margin-bottom: 25px;
+      }
+
+      .country-page .lists {
+        display: flex;
+        gap: 60px;
+      }
+
+      .country-page .lists p {
+        margin-bottom: 10px;
+      }
+
+      .country-page .borders {
+        margin-top: 40px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .country-page .borders button {
+        background: hsl(209, 23%, 22%);
+        color: white;
+        border: none;
+        padding: 5px 15px;
+        border-radius: 4px;
+      }
+      .show {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="head">
+        <p style="padding-left: 80px"><b>Where in the world!</b></p>
+        <p style="display: flex; align-items: center; font-size: 12px">
+          <img
+            width="30px"
+            src="Screenshot 2026-01-13 at 20.59.13.png"
+            alt=""
+          />Dark: Mode
+        </p>
+      </div>
+      <div class="minicontainer">
+        <div class="menu">
+          <fieldset
+            style="
+              width: 450px;
+              border: none;
+              background-color: hsl(209, 23%, 22%);
+              display: flex;
+              align-items: center;
+              border-radius: 5px;
+            "
+          >
+            <input
+              style="
+                font-size: 14px;
+                border: none;
+                background-color: hsl(209, 23%, 22%);
+                color: rgba(255, 255, 255, 0.755);
+              "
+              type="text"
+              id="card"
+              placeholder="Search for a counrty..."
+            />
+          </fieldset>
+          <select
+            style="
+              background-color: hsl(209, 23%, 22%);
+              border: none;
+              color: rgba(255, 255, 255, 0.755);
+            "
+            id="region-filter"
+          >
+            <option class="fil" value="" disabled hidden selected>
+              Filter by Region
+            </option>
+            <option class="fil" value="America">America</option>
+            <option class="fil" value="Africa">Africa</option>
+            <option class="fil" value="Asia">Asia</option>
+            <option class="fil" value="Europe">Europe</option>
+          </select>
+        </div>
+
+        <div class="BIG1">
+          <div class="cards">
+            <div class="card">
+              <div class="image">
+                <img
+                  style="object-fit: cover; width: 100%; height: 100%"
+                  src="https://i.pinimg.com/1200x/29/ca/a8/29caa8f691442892e65924149c5015b3.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="textofcard">
+                <p><b>Germany</b></p>
+                <br />
+                <p style="font-size: 13px">
+                  Population: <span>81.770.900</span>
+                </p>
+                <p style="font-size: 13px">
+                  Region: <span class="region-filter">Europe</span>
+                </p>
+                <p style="font-size: 13px">Capital:<span> Berlin</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cards">
+            <div class="card">
+              <div class="image">
+                <img
+                  style="object-fit: cover; width: 100%; height: 100%"
+                  src="https://i.pinimg.com/1200x/d5/ea/ce/d5eace78696ba3121fa60aba84786c60.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="textofcard">
+                <p><b>United States of America</b></p>
+                <br />
+                <p style="font-size: 13px">
+                  Population: <span>323,947.000</span>
+                </p>
+                <p style="font-size: 13px">
+                  Region: <span class="region-filter">America</span>
+                </p>
+                <p style="font-size: 13px">
+                  Capital:<span>Washington, D.C.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="cards">
+            <div class="card">
+              <div class="image">
+                <img
+                  style="object-fit: cover; width: 100%; height: 100%"
+                  src="https://i.pinimg.com/736x/84/68/0b/84680be403f82ad972a71394b2be9d4d.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="textofcard">
+                <p><b>Brazil</b></p>
+                <br />
+                <p style="font-size: 13px">
+                  Population: <span>323,947.000</span>
+                </p>
+                <p style="font-size: 13px">
+                  Region: <span class="region-filter">America</span>
+                </p>
+                <p style="font-size: 13px">
+                  Capital:<span>Washington, D.C.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="cards">
+            <div class="card">
+              <div class="image">
+                <img
+                  style="object-fit: cover; width: 100%; height: 100%"
+                  src="https://i.pinimg.com/1200x/5f/a1/90/5fa19097cbd27a5a7f136360ceb8c00e.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="textofcard">
+                <p><b>Iceland</b></p>
+                <br />
+                <p style="font-size: 13px">
+                  Population: <span>81.770.900</span>
+                </p>
+                <p style="font-size: 13px">
+                  Region: <span class="region-filter">Europe</span>
+                </p>
+                <p style="font-size: 13px">Capital:<span> Berlin</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cards">
+            <div class="card">
+              <div class="image">
+                <img
+                  style="object-fit: cover; width: 100%; height: 100%"
+                  src="https://i.pinimg.com/1200x/5b/3c/4d/5b3c4d75d1f2963e0861a3b3bf930135.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="textofcard">
+                <p><b>Afghanistan</b></p>
+                <br />
+                <p style="font-size: 13px">
+                  Population: <span>81.770.900</span>
+                </p>
+                <p style="font-size: 13px">
+                  Region: <span class="region-filter">Europe</span>
+                </p>
+                <p style="font-size: 13px">Capital:<span> Berlin</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cards">
+            <div class="card">
+              <div class="image">
+                <img
+                  style="object-fit: cover; width: 100%; height: 100%"
+                  src="https://i.pinimg.com/1200x/f6/43/b6/f643b68c66c17a364aa8b8d50fbd9b3a.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="textofcard">
+                <p><b>Aland Islands</b></p>
+                <br />
+                <p style="font-size: 13px">
+                  Population: <span>81.770.900</span>
+                </p>
+                <p style="font-size: 13px">
+                  Region: <span class="region-filter">Europe</span>
+                </p>
+                <p style="font-size: 13px">Capital:<span> Berlin</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cards">
+            <div class="card">
+              <div class="image">
+                <img
+                  style="object-fit: cover; width: 100%; height: 100%"
+                  src="https://i.pinimg.com/1200x/cf/5f/5f/cf5f5fdf1e001a9249f9437fd5dc3c62.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="textofcard">
+                <p><b>Albania</b></p>
+                <br />
+                <p style="font-size: 13px">
+                  Population: <span>81.770.900</span>
+                </p>
+                <p style="font-size: 13px">
+                  Region: <span class="region-filter">Europe</span>
+                </p>
+                <p style="font-size: 13px">Capital:<span> Berlin</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="cards">
+            <div class="card">
+              <div class="image">
+                <img
+                  style="object-fit: cover; width: 100%; height: 100%"
+                  src="https://i.pinimg.com/736x/46/b5/ed/46b5ed67612e9a6808d1124faf79d223.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="textofcard">
+                <p><b>Algeria</b></p>
+                <br />
+                <p style="font-size: 13px">
+                  Population: <span>81.770.900</span>
+                </p>
+                <p style="font-size: 13px">
+                  Region: <span class="region-filter">Europe</span>
+                </p>
+                <p style="font-size: 13px">Capital:<span> Berlin</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="up"></div>
+    </div>
+    <script>
+      const cards = [...document.querySelectorAll(".card")];
+      const select = document.querySelector("#region-filter");
+      select.addEventListener("click", function () {
+        const selected = select.value;
+        const filtered = cards.filter((card) => {
+          const region = card.querySelector(".region-filter").textContent;
+          return selected === "" || region === selected;
+        });
+        cards.forEach((i) => (i.style.display = "none"));
+        filtered.forEach((i) => (i.style.display = "block"));
+      });
+    </script>
+  </body>
+</html>
